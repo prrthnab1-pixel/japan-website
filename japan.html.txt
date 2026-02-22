@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Operation: Kidnap Aiswarya 🇯🇵</title>
+<style>
+body {
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  text-align:center;
+  color:white;
+  transition: 1s;
+}
+
+.scene {
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+button {
+  padding:12px 20px;
+  margin:10px;
+  border:none;
+  border-radius:25px;
+  background:#ff4da6;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover {
+  transform:scale(1.1);
+  background:#ff1a8c;
+}
+
+.fade {
+  animation: fade 1s ease-in-out;
+}
+
+@keyframes fade {
+  from {opacity:0;}
+  to {opacity:1;}
+}
+</style>
+</head>
+<body id="body">
+
+<div class="scene fade" id="content">
+  <h1>March 10. 5:32 AM.</h1>
+  <p>Aiswarya is peacefully sleeping.</p>
+  <p>Big mistake.</p>
+  <button onclick="airport()">🔓 Open the door</button>
+</div>
+
+<script>
+
+function airport(){
+  document.body.style.background="#111";
+  document.getElementById("content").innerHTML = `
+    <h1>Airport Chaos ✈️</h1>
+    <p>Prarthana holding tickets.</p>
+    <p>Amitha acting suspicious.</p>
+    <p>Destination revealed...</p>
+    <h2>JAPAN 🇯🇵</h2>
+    <button onclick="tokyo()">Land in Tokyo</button>
+  `;
+}
+
+function tokyo(){
+  document.body.style.background="linear-gradient(to right, #141e30, #243b55)";
+  document.getElementById("content").innerHTML = `
+    <h1>Welcome to Tokyo 🌆</h1>
+    <p>Neon lights. Chaos. Main character energy activated.</p>
+    <button onclick="shibuya()">Shibuya Crossing</button>
+    <button onclick="sushi()">Sushi Disaster</button>
+  `;
+}
+
+function shibuya(){
+  document.body.style.background="#000";
+  document.getElementById("content").innerHTML = `
+    <h1>Shibuya Crossing 🎬</h1>
+    <p>Thousands walking.</p>
+    <p>But spotlight on Aiswarya.</p>
+    <p>Prarthana: "Walk dramatically."</p>
+    <p>Amitha: "It's your movie."</p>
+    <button onclick="kyoto()">Take train to Kyoto 🚄</button>
+  `;
+}
+
+function sushi(){
+  document.body.style.background="#660033";
+  document.getElementById("content").innerHTML = `
+    <h1>Sushi Regret 🍣</h1>
+    <p>Aiswarya: "I'll try something new."</p>
+    <p>Immediate regret.</p>
+    <p>Prarthana recording for blackmail.</p>
+    <button onclick="kyoto()">Escape to Kyoto 🚄</button>
+  `;
+}
+
+function kyoto(){
+  document.body.style.background="linear-gradient(to right, #ffafbd, #ffc3a0)";
+  document.getElementById("content").innerHTML = `
+    <h1>Kyoto Sakura 🌸</h1>
+    <p>Cherry blossoms falling.</p>
+    <p>Peaceful. Emotional.</p>
+    <p>Amitha: "If you cry, I'm crying."</p>
+    <button onclick="nara()">Go to Nara 🦌</button>
+  `;
+}
+
+function nara(){
+  document.body.style.background="#996633";
+  document.getElementById("content").innerHTML = `
+    <h1>Nara Deer Attack 🦌</h1>
+    <p>A deer bows to Aiswarya.</p>
+    <p>Then steals her snack.</p>
+    <p>Prarthana: "Character development."</p>
+    <button onclick="osaka()">Osaka Night 🌃</button>
+  `;
+}
+
+function osaka(){
+  document.body.style.background="#222";
+  document.getElementById("content").innerHTML = `
+    <h1>Osaka Night Lights 🌃</h1>
+    <p>Street food. Laughing. Tired but happy.</p>
+    <p>You matter more than you know.</p>
+    <button onclick="birthday()">Final Surprise 🎂</button>
+  `;
+}
+
+function birthday(){
+  document.body.style.background="black";
+  document.getElementById("content").innerHTML = `
+    <h1>🎉 HAPPY BIRTHDAY AISWARYA 🎉</h1>
+    <p>From your chaotic travel partners,</p>
+    <p>Prarthana & Amitha 🤍</p>
+    <p>Next trip: Real Japan.</p>
+  `;
+}
+
+</script>
+
+</body>
+</html>
